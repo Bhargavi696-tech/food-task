@@ -1,0 +1,234 @@
+h3{
+    text-align: center;
+    color: brown;
+}
+h2{
+    text-align: center;
+    color: azure;
+}
+
+.container{
+    height:100%;
+    width:100%;
+    border:2px solid black;
+    display: flex;
+    flex-wrap:wrap;   
+    justify-content:space-around;
+    box-sizing: border-box;
+    
+   
+}
+.child1{
+    height:50vh;
+    width:30%;
+    background-color: aquamarine;
+    border: 2px solid black;
+    object-fit: cover;
+    align-items: center;
+    border-radius:30px;
+    padding-left:10px ;
+   
+}  
+.child1 img{ 
+    width:400px;
+    height:150px;
+    align-items: center;
+    border:2px solid black;
+    border-radius: 30px;
+   
+}
+.child1 img:hover{
+    transform:scale(1.1);
+    transition:0.3s;
+}
+.child2 img:hover{
+    transform:scale(1.1);
+    transition:0.3s;
+
+}
+.child3 img:hover{
+    transform:scale(1.1);
+    transition:0.3s;
+
+}
+.child4 img:hover{
+    transform:translateX(20px);
+    transition:0.3s;
+
+}
+.child5 img:hover{
+    transform:translatex(20px);
+    transition:0.3s;
+}
+.child1 p:hover{
+    transform:skew(30deg);
+    transition:0.3s;
+}
+.child2 p:hover{
+    transform:rotate(15deg);
+    transition:0.3s;
+}
+.child3 p:hover{
+    transform:translatey(20px);
+    transition:0.3s;
+}
+.child4 p:hover{
+    transform:translatex(20px);
+    transition:0.3s;
+}
+.child5 p:hover{
+    transform:skew(30deg);
+    transition:0.3s;
+}
+.child1 p{
+    align-items: center;
+    border:2px solid black;
+    border-radius: 10px;
+  margin-left:10px;
+  margin-right:10px;
+  background-color: rgb(246, 79, 207);
+}
+.child1 h3{
+    text-align: center;
+    color: rgb(239, 19, 140);
+}
+.child2{
+    height:50vh;
+    width:30%;
+    background-color: rgb(245, 122, 173);
+    border: 2px solid black;
+     border-radius:30px;
+     object-fit: cover;
+     align-items: center;
+      padding-left:10px ;
+}
+.child2 img{
+    width:400px;
+    height:150px;
+    align-items: center;
+    border:2px solid black;
+    border-radius: 30px;
+
+}
+.child2 p{
+    align-items: center;
+    border:2px solid black;
+    border-radius: 30px;
+    margin-left:10px;
+  margin-right:10px;
+  background-color: aqua;
+}
+.child2 h3{
+    text-align: center;
+    color: rgb(169, 4, 103);
+}
+.child3{
+    height:50vh;
+    width:30%;
+    background-color: rgb(83, 219, 46);
+    border: 2px solid black;
+     border-radius:30px;
+     object-fit: cover;
+     align-items: center;
+      padding-left:10px ;
+}
+.child3 img{
+    width:400px;
+    height:150px;
+    align-items: center;
+    border:2px solid black;
+    border-radius: 30px;
+}
+.child3 p{
+    align-items: center;
+    border:2px solid black;
+    border-radius: 30px;
+    margin-left:10px;
+  margin-right:10px;
+  background-color: rgb(179, 120, 234);
+}
+.inner-container{
+    height:100%;
+    width:100%;
+    border:2px solid;
+    display: flex;
+    flex-wrap:wrap;   
+    justify-content:space-around;
+    box-sizing: border-box;
+   
+} 
+.inner-container1{
+    height:100%;
+    width:100%;
+    display:flex;
+    border:2px solid;
+    justify-content:space-around;
+   
+
+} 
+.child4{
+    height:50vh;
+    width:30%;
+    background-color: rgba(233, 240, 96, 0.918);
+    border: 2px solid black;
+    object-fit: cover;
+     align-items: center;
+    border-radius:30px;
+     padding-left:10px ;
+} 
+.child4 img{
+    width:400px;
+    height:150px;
+    align-items: center;
+    border:2px solid black;
+    border-radius: 30px;
+}
+.child4 p{
+    align-items: center;
+    border:2px solid black;
+    border-radius: 30px;
+    margin-left:10px;
+  margin-right:10px;
+  background-color: rgb(105, 236, 91);
+  margin-top: 10px;
+}
+.child5{
+    height:50vh;
+    width:30%;
+    background-color: rgb(129, 104, 229);
+    border: 2px solid black;
+     border-radius:30px;
+     object-fit: cover;
+     align-items: center;
+      padding-left:10px ;
+      
+}
+.child5 img{
+    width:400px;
+    height:150px;
+    align-items: center;
+    border:2px solid black;
+    border-radius: 30px;
+}
+.child5 p{
+    align-items: center;
+    border:2px solid rgb(24, 23, 23);
+    border-radius: 30px;
+    margin-left:10px;
+  margin-right:10px;
+  background-color: rgb(226, 127, 65);
+  margin-top:10px;
+}
+.child5 h3{
+    text-align: center;
+    color: rgb(183, 40, 8);
+}
+body{margin:0;
+    min-height:100vh;
+    background-color:papayawhip;
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+    background-attachment: fixed;
+    background-image:url(https://static.vecteezy.com/system/resources/thumbnails/033/349/969/small_2x/background-frame-food-fresh-top-view-ai-generated-photo.jpg)
+}
